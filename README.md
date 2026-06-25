@@ -135,35 +135,40 @@ Generación de Gateway Token.
 Configuración de autenticación.
 Validación de estado del Gateway.
 Verificación de puertos expuestos.
-8. Diagnóstico de Conectividad
+
+
+### Diagnóstico de Conectividad
 
 Una vez operativo el Gateway, la interfaz web seguía mostrando errores de conexión.
 
-Problema encontrado
+#### Problema encontrado
 
 El navegador mostraba:
 
-Origin Not Allowed
-Connect Failed
-Errores de WebSocket
-Análisis realizado
+- Origin Not Allowed
+- Connect Failed
+- Errores de WebSocket
+  
+#### Análisis realizado
 
 Se revisó:
 
-Docker Compose
-Configuración Gateway
-Variables de entorno
-Configuración de red
-Security Groups AWS
-9. Implementación de HTTPS
+- Docker Compose
+- Configuración Gateway
+- Variables de entorno
+- Configuración de red
+- Security Groups AWS
+
+  
+### Implementación de HTTPS
 
 Se identificó que el problema estaba relacionado con restricciones de seguridad del navegador para conexiones WebSocket remotas.
 
-Solución aplicada
+#### Solución aplicada
 
 Implementación de Nginx como Reverse Proxy.
 
-Arquitectura final:
+### Arquitectura final:
 
 Internet
 ↓
@@ -177,20 +182,17 @@ Docker Compose
 ↓
 AWS EC2
 
-Configuración realizada
-Instalación de Nginx.
-Configuración Reverse Proxy.
-Configuración SSL.
-Certificado Autofirmado.
-Habilitación de tráfico HTTPS.
-10. Resultado Final
+
+#### Configuración realizada
+- Instalación de Nginx.
+- Configuración Reverse Proxy.
+- Configuración SSL.
+- Certificado Autofirmado.
+- Habilitación de tráfico HTTPS.
+
+  
+### Resultado Final
 
 La plataforma OpenClaw quedó completamente operativa y accesible mediante navegador web.
 
-Validaciones realizadas
-Gateway Healthy.
-Docker Containers Healthy.
-Acceso remoto funcional.
-Comunicación HTTPS.
-Persistencia de datos operativa.
-Plataforma IA disponible desde Internet.
+
